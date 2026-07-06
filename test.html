@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Вадим Иончиков · дизайнер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Nunito:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f3efe4;
+      background-image: radial-gradient(circle at 20% 30%, rgba(210, 190, 160, 0.25) 1px, transparent 1px);
+      background-size: 50px 50px;
+      font-family: 'Nunito', 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem 1.5rem;
+      margin: 0;
+      color: #2e2b26;
+    }
+
+    .notebook {
+      max-width: 780px;
+      width: 100%;
+      background: #fefdf7;
+      border-radius: 2px 20px 20px 2px;
+      box-shadow: 
+        0 12px 28px rgba(0,0,0,0.08),
+        0 4px 10px rgba(0,0,0,0.04),
+        inset -2px 0 0 rgba(0,0,0,0.02);
+      position: relative;
+      padding: 2.8rem 2.8rem 2.2rem;
+      border-left: 6px solid #e4bfb0;
+      background: linear-gradient(to right, #fefaf5 0%, #fffcf4 15%, #fefdf7 100%);
+      transition: all 0.2s ease;
+    }
+
+    .notebook::before {
+      content: "";
+      position: absolute;
+      left: -14px;
+      top: 30px;
+      width: 10px;
+      height: 10px;
+      background: #efe3d8;
+      border-radius: 50%;
+      box-shadow: 
+        0 34px 0 #efe3d8,
+        0 68px 0 #efe3d8,
+        0 102px 0 #efe3d8,
+        0 136px 0 #efe3d8;
+    }
+
+    .tape {
+      position: absolute;
+      top: -14px;
+      right: 40px;
+      width: 80px;
+      height: 30px;
+      background: rgba(250, 240, 210, 0.8);
+      backdrop-filter: blur(2px);
+      transform: rotate(1.5deg);
+      border-radius: 2px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      border: 1px dashed #d4b68a;
+    }
+
+    h1 {
+      font-family: 'Caveat', cursive;
+      font-size: 3.4rem;
+      font-weight: 600;
+      line-height: 1.1;
+      color: #3b3a36;
+      margin-bottom: 0.25rem;
+      letter-spacing: 0.5px;
+      transform: rotate(-0.5deg);
+      text-shadow: 1px 1px 0 rgba(0,0,0,0.03);
+      position: relative;
+      display: inline-block;
+    }
+
+    h1::after {
+      content: "";
+      position: absolute;
+      left: -4px;
+      bottom: -2px;
+      width: 105%;
+      height: 10px;
+      background: rgba(245, 200, 140, 0.5);
+      border-radius: 20px;
+      z-index: -1;
+      transform: rotate(-0.8deg);
+    }
+
+    .subtitle {
+      font-family: 'Caveat', cursive;
+      font-size: 1.7rem;
+      font-weight: 400;
+      color: #6b5e53;
+      margin-top: 0.2rem;
+      margin-bottom: 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .subtitle span {
+      background: #f7eedb;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      font-size: 1.3rem;
+      display: inline-block;
+      transform: rotate(0.5deg);
+    }
+
+    .typewriter-text {
+      font-family: 'Caveat', cursive;
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #2b2b28;
+      background: #fcfaf2;
+      padding: 0.8rem 1.2rem;
+      border-radius: 20px 20px 20px 8px;
+      margin: 1.2rem 0 1.5rem;
+      line-height: 1.5;
+      border: 1px solid #ede3cf;
+      box-shadow: 3px 3px 0 rgba(200, 180, 140, 0.2);
+      word-break: break-word;
+      position: relative;
+      min-height: 4rem;
+    }
+
+    .cursor-blink {
+      display: inline-block;
+      width: 2px;
+      height: 1.5rem;
+      background: #5e4e3c;
+      margin-left: 2px;
+      animation: blink 1s steps(1) infinite;
+      vertical-align: middle;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .services-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 2rem 0 1.8rem;
+    }
+
+    .service-card {
+      background: #fffdf7;
+      border: 2px dashed #dac09a;
+      border-radius: 18px 6px 18px 6px;
+      padding: 1.2rem 1.2rem;
+      flex: 1 1 170px;
+      font-family: 'Caveat', cursive;
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: #4f4a42;
+      box-shadow: 4px 4px 0 #efe2cd;
+      transition: 0.15s ease;
+      position: relative;
+      background: #fffbf2;
+      transform: rotate(-0.3deg);
+    }
+
+    .service-card:nth-child(2) {
+      transform: rotate(0.8deg);
+      border-radius: 8px 18px 8px 18px;
+    }
+
+    .service-card:nth-child(3) {
+      transform: rotate(-0.5deg);
+    }
+
+    .service-card:hover {
+      box-shadow: 6px 6px 0 #dbbc8c;
+      transform: rotate(0deg) translateY(-3px);
+      border-color: #c7a16b;
+    }
+
+    .service-card i {
+      font-style: normal;
+      font-size: 2rem;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+
+    .note-doodle {
+      font-family: 'Caveat', cursive;
+      font-size: 1.25rem;
+      color: #a78b6f;
+      margin: 1.2rem 0 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-left: 3px solid #f3cd9b;
+      padding-left: 1rem;
+      font-weight: 400;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 2rem;
+      border-top: 2px dotted #e2cfb3;
+      padding-top: 1.5rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-family: 'Caveat', cursive;
+      font-size: 1.5rem;
+    }
+
+    .contact-links a {
+      text-decoration: none;
+      background: #f8f2e5;
+      padding: 0.4rem 1.2rem;
+      border-radius: 30px;
+      color: #4b3f32;
+      transition: 0.2s;
+      border: 1px solid #e7cfaa;
+      display: inline-block;
+      transform: rotate(-0.5deg);
+    }
+
+    .contact-links a:hover {
+      background: #f3e0c0;
+      border-color: #c59a5e;
+      transform: rotate(0deg) scale(1.03);
+    }
+
+    .signature {
+      font-family: 'Caveat', cursive;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #5a4a37;
+      transform: rotate(-3deg);
+      margin-top: 0.5rem;
+      opacity: 0.9;
+    }
+
+    .hand-drawn-circle {
+      display: inline-block;
+      border: 2px solid #d8b27b;
+      border-radius: 50%;
+      padding: 0.1rem 0.7rem;
+      transform: rotate(2deg);
+      background: rgba(252, 243, 225, 0.7);
+    }
+
+    @media (max-width: 550px) {
+      .notebook {
+        padding: 1.8rem 1.5rem;
+      }
+      h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook">
+    <div class="tape"></div>
+    
+    <h1>Вадим Иончиков</h1>
+    <div class="subtitle">
+      дизайню смыслы <span>✨ и интерфейсы</span>
+    </div>
+
+    <div class="typewriter-text" id="typewriter"></div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <i>🎨</i> айдентика & лого
+      </div>
+      <div class="service-card">
+        <i>📱</i> веб-дизайн
+      </div>
+      <div class="service-card">
+        <i>📦</i> упаковка смыслов
+      </div>
+    </div>
+
+    <div class="note-doodle">
+      ✍️ сейчас открыт для фриланса · отвечаю быстро, потому что почта в телефоне
+    </div>
+
+    <div class="contact-row">
+      <div class="contact-links">
+        <a href="mailto:c8640045@gmail.com">📧 c8640045@gmail.com</a>
+        <a href="tel:+79964484939">📲 +7 996 448-49-39</a>
+        <a href="#">📷 @vadimionchikov</a>
+      </div>
+      <div class="signature">
+        <span class="hand-drawn-circle">Вадим</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      const phrases = [
+        "Привет! Я Вадим. Делаю дизайн, от которого не устают глаза.",
+        "Рисую интерфейсы, в которых хочется остаться подольше.",
+        "Помогаю брендам звучать тише, но увереннее.",
+        "Меньше воды, больше воздуха — мой подход к макетам."
+      ];
+      
+      const randomPhrase = phrases[Math.floor(Math.random() * phrases.length)];
+      
+      const typewriterElement = document.getElementById('typewriter');
+      let charIndex = 0;
+      let currentText = '';
+      const typingSpeed = 45;
+      
+      function typeNextChar() {
+        if (charIndex < randomPhrase.length) {
+          const nextChar = randomPhrase.charAt(charIndex);
+          currentText += nextChar;
+          typewriterElement.innerHTML = currentText + '<span class="cursor-blink"></span>';
+          charIndex++;
+          
+          let delay = typingSpeed;
+          if (nextChar === ' ' || nextChar === ',' || nextChar === '.') {
+            delay = typingSpeed + Math.floor(Math.random() * 60 + 30);
+          } else if (Math.random() < 0.15) {
+            delay = typingSpeed + Math.floor(Math.random() * 90 + 40);
+          } else {
+            delay = typingSpeed + Math.floor(Math.random() * 30 - 8);
+          }
+          
+          setTimeout(typeNextChar, Math.max(30, delay));
+        } else {
+          if (!currentText.endsWith('.') && !currentText.endsWith('!') && !currentText.endsWith('?')) {
+            currentText += '.';
+          }
+          typewriterElement.innerHTML = currentText;
+        }
+      }
+      
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          typewriterElement.innerHTML = '<span class="cursor-blink"></span>';
+          typeNextChar();
+        }, 300);
+      });
+    })();
+  </script>
+</body>
+</html>
